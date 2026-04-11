@@ -124,11 +124,11 @@ Material:
     m_Ints: []
     m_Floats:
     - Vector1_7722A149: 0.05
-    - Vector1_AADD838F: 10
-    - Vector1_C1D16DBE: 0.5
-    - Vector1_C39D93FF: 0.2
-    - Vector1_CE098D07: 0.1
-    - Vector1_EBB5CF27: 1
+    - Vector1_AADD838F: 20
+    - Vector1_C1D16DBE: 1
+    - Vector1_C39D93FF: 0.4
+    - Vector1_CE098D07: 0.2
+    - Vector1_EBB5CF27: 2
     - _Big_Wave: 7.7
     - _Big_WindAmount: 0.4
     - _Big_Windspeed: 0.75
@@ -166,8 +166,8 @@ Material:
     - _ZWrite: 1
     - __dirty: 1
     m_Colors:
-    - Color_369F793F: {r: 0.34308195, g: 0.5283019, b: 0.29654682, a: 0}
-    - Color_FA85148A: {r: 0.36973467, g: 0.5660378, b: 0.29636884, a: 0}
+    - Color_369F793F: {r: 0.33962262, g: 0.30633286, b: 0.28996083, a: 0}
+    - Color_FA85148A: {r: 0.058823533, g: 0.043137256, b: 0.007843138, a: 0}
     - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _ColorTint: {r: 0.45117667, g: 0.49264705, b: 0.19198745, a: 0}
     - _EmissionColor: {r: 0.021044616, g: 0.03676468, b: 0, a: 0}
